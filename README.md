@@ -77,3 +77,34 @@ python 04-information-theory/entropy.py
 ## License
 
 MIT
+
+
+---
+
+## Contributors & Domain Experts
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/mlnjsh">
+        <img src="https://github.com/mlnjsh.png" width="80px;" alt="Milan Amrut Joshi"/><br />
+        <sub><b>Milan Amrut Joshi</b></sub>
+      </a><br />
+      <sub>Project Author</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/3b1b">
+        <img src="https://github.com/3b1b.png" width="80px;" alt="3Blue1Brown"/><br />
+        <sub><b>3Blue1Brown</b></sub>
+      </a><br />
+      <sub>Visual math education</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/mml-book">
+        <img src="https://github.com/mml-book.png" width="80px;" alt="MML Book"/><br />
+        <sub><b>MML Book</b></sub>
+      </a><br />
+      <sub>Math for Machine Learning textbook</sub>
+    </td>
+  </tr>
+</table>
